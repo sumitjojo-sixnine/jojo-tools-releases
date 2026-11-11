@@ -1,1 +1,8 @@
-{"version":"1.1.0","url":"https://github.com/sumitjojo-sixnine/jojo-tools-releases/releases/download/v1.1.0/JOJO-Tools-1.1.0.zip","sha256":"52aac867bc6c00cbb85652b3e91602bf6311e32da3d2ed10fc4a05117e5f15e5","notes":"Self-updater\nGrid transition: footage swap + live controls\nCarousel: proximity falloff, duplicator\nCurves: bezier handles for Elastic and Bounce","date":"2026-11-11"}
+{
+  "version": "1.2.0",
+  "url": "https://github.com/sumitjojo-sixnine/jojo-tools-releases/releases/download/v1.2.0/JOJO-Tools-1.2.0.zip",
+  "sha256": "361c290fae00101c2fa3e7c86ab244d10e04eb949a4d2a05b518497778c57d94",
+  "notes": "One-click tool installer: Loader → Setup downloads FFmpeg and Real-ESRGAN for you\nFirst-run reminder when tools are missing",
+  "date": "2026-11-11"
+}
+
