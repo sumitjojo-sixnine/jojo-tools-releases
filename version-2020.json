@@ -1,0 +1,8 @@
+{
+  "version": "1.2.5",
+  "edition": "AE 2020",
+  "url": "https://github.com/sumitjojo-sixnine/jojo-tools-releases/releases/download/v1.2.5/JOJO-Tools-1.2.5-AE2020.zip",
+  "sha256": "ff8aa3561658ab652dfe6498991b44bc98bac116a262112fe7dd12db6922c8e8",
+  "notes": "First AE 2020 edition\nOne-click install\nGraph: edit expression settings from the panel, mirror option, Read copies any curve\nComp duplicator: fully independent copies\nDupe Cleaner now removes duplicate frames properly\nMore shapes and gradients, effect and preset search, favourites",
+  "date": "2026-12-14"
+}
