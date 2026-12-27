@@ -1,7 +1,7 @@
 {
-  "version": "1.2.6",
-  "url": "https://github.com/sumitjojo-sixnine/jojo-tools-releases/releases/download/v1.2.6/JOJO-Tools-1.2.6.zip",
-  "sha256": "b4ba6ef8b467c401257352520584ab4a477204a21dc6ebb7a8f93166dd8d7720",
-  "notes": "Reference viewer: change or clear the image any time\nNew colour wheel like AE's own picker\nNulls can add Motion Tile or RepeTile with plain values; label colours follow your AE preferences\nExpression controls work on your own expressions too\nCurves presets: Built-in / My presets in one card, saved presets appear on their own\nSakugabooru favourites; upscale with J O J O Enhance\nCarousel live preview and fixes; Un-precomp keeps layer order",
-  "date": "2026-12-27"
+  "version": "1.2.7",
+  "url": "https://github.com/sumitjojo-sixnine/jojo-tools-releases/releases/download/v1.2.7/JOJO-Tools-1.2.7.zip",
+  "sha256": "aa133d899cb8d34565fce63c146f478e03c40e20ca8543d7bd7c5c4f6dd7d45e",
+  "notes": "Fixed: saving Curves presets sometimes did nothing\nUnnamed presets no longer overwrite an existing one",
+  "date": "2026-12-28"
 }
