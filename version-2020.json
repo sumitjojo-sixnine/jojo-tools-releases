@@ -1,8 +1,8 @@
 {
-  "version": "1.2.5",
+  "version": "1.2.6",
   "edition": "AE 2020",
-  "url": "https://github.com/sumitjojo-sixnine/jojo-tools-releases/releases/download/v1.2.5/JOJO-Tools-1.2.5-AE2020.zip",
-  "sha256": "ff8aa3561658ab652dfe6498991b44bc98bac116a262112fe7dd12db6922c8e8",
-  "notes": "First AE 2020 edition\nOne-click install\nGraph: edit expression settings from the panel, mirror option, Read copies any curve\nComp duplicator: fully independent copies\nDupe Cleaner now removes duplicate frames properly\nMore shapes and gradients, effect and preset search, favourites",
-  "date": "2026-12-14"
+  "url": "https://github.com/sumitjojo-sixnine/jojo-tools-releases/releases/download/v1.2.6/JOJO-Tools-1.2.6-AE2020.zip",
+  "sha256": "d57344f5a2482853991297243a5c16e4f373a381d91969fd9f22ce97016cff12",
+  "notes": "Reference viewer: change or clear the image any time\nNew colour wheel like AE's own picker\nNulls can add Motion Tile or RepeTile with plain values; label colours follow your AE preferences\nExpression controls work on your own expressions too\nCurves presets: Built-in / My presets in one card, saved presets appear on their own\nSakugabooru favourites; upscale with J O J O Enhance\nCarousel live preview and fixes; Un-precomp keeps layer order",
+  "date": "2026-12-27"
 }
