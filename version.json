@@ -1,7 +1,7 @@
 {
-  "version": "1.2.7",
-  "url": "https://github.com/sumitjojo-sixnine/jojo-tools-releases/releases/download/v1.2.7/JOJO-Tools-1.2.7.zip",
-  "sha256": "aa133d899cb8d34565fce63c146f478e03c40e20ca8543d7bd7c5c4f6dd7d45e",
-  "notes": "Fixed: saving Curves presets sometimes did nothing\nUnnamed presets no longer overwrite an existing one",
+  "version": "1.2.8",
+  "url": "https://github.com/sumitjojo-sixnine/jojo-tools-releases/releases/download/v1.2.8/JOJO-Tools-1.2.8.zip",
+  "sha256": "94a4754194155c45427831d67575a3c33c509a32e43a3aa11cf4d59f187a4fed",
+  "notes": "Curves now work on time-reversed layers (no more 'No easable keyframe pairs')\nAdjustment layer button always makes exactly one layer",
   "date": "2026-12-28"
 }
